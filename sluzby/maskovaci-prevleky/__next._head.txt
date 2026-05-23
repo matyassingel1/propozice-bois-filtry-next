@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[50944,["/propozice-bois-filtry-next/_next/static/chunks/0wz79~ylpi~s~.js","/propozice-bois-filtry-next/_next/static/chunks/11iylqxd7w~up.js"],"ViewportBoundary"]
+3:I[50944,["/propozice-bois-filtry-next/_next/static/chunks/0wz79~ylpi~s~.js","/propozice-bois-filtry-next/_next/static/chunks/11iylqxd7w~up.js"],"MetadataBoundary"]
+4:"$Sreact.suspense"
+0:{"rsc":["$","$1","h",{"children":[null,["$","$L2",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","div",null,{"hidden":true,"children":["$","$L3",null,{"children":["$","$4",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"B.O.I.S. — Filtry | NBC ochrana · Multispektrální maskování · Brno · od 1991"}],["$","meta","1",{"name":"description","content":"Vývoj a výroba multispektrálních maskovacích prostředků (pokryvy, clony, mobilní maskování, převleky), prodyšných NBC ochranných oděvů FOP-96 a speciálních vzduchových filtrů. NATO NCAGE 2552G."}]]}]}]}],null]}],"isPartial":false,"staleTime":300,"varyParams":null,"buildId":"VOmlLxcEneGlOuiWBt9Cy"}

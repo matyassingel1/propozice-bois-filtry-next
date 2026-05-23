@@ -1,0 +1,5 @@
+1:"$Sreact.fragment"
+2:I[90728,["/propozice-bois-filtry-next/_next/static/chunks/0wz79~ylpi~s~.js","/propozice-bois-filtry-next/_next/static/chunks/11iylqxd7w~up.js"],"default"]
+3:I[68528,["/propozice-bois-filtry-next/_next/static/chunks/0wz79~ylpi~s~.js","/propozice-bois-filtry-next/_next/static/chunks/11iylqxd7w~up.js"],"default"]
+4:[]
+0:{"rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"isPartial":false,"staleTime":300,"varyParams":"$W4","buildId":"VOmlLxcEneGlOuiWBt9Cy"}
